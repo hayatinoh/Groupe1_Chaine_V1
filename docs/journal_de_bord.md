@@ -6,3 +6,6 @@
 | 04/12/2026 | Dépôt créé. La documentation des données figure dans `data/README.md`. Notebook de contrôle et de calcul des différences préparé. | Exécuter sur les deux GeoTIFF puis consigner le résultat et les anomalies. |
 
 Après l’exécution, noter les versions de Python et des bibliothèques, les contrôles passés, le nombre de pixels communs valides et les sorties produites. Le notebook est la première partie de la chaîne. Les masques, la partition par événement, les modèles et leur évaluation seront documentés au fur et à mesure.
+
+
+Les images Sentinel‑1 du 2 et du 14 décembre 2025 ont été contrôlées et présentent la même grille en EPSG:32629, avec un pas de 10 m. Les différences de rétrodiffusion (14 décembre moins 2 décembre) ont été calculées pour VV et VH. Chaque carte compte 2 173 549 pixels valides (99,55 %). Les GeoTIFF et le rapport controle_safi.json ont été enregistrés dans Safi_Sentinel1_resultats.
